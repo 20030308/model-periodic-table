@@ -4,7 +4,7 @@
 
 ## 特性
 
-- **每个模型是一个“元素”格子**：原子序数 + 品牌图标（DeepSeek、智谱、千问、Kimi 等，按模型名和提供商自动识别；识别不出的显示化学式符号），不同提供商按颜色区分。
+- **每个模型是一个“元素”格子**：原子序数 + 品牌图标（DeepSeek、智谱、千问、Kimi 等，按模型名和提供商自动识别；识别不出的先按提供商显示 App 图标，再无匹配时显示化学式符号），不同提供商按颜色区分。提供商名称前显示对应的 App 图标（小浣熊、WorkBuddy、Trae、AutoClaw、Qoder、CodeArts、ZCode、豆包工作、书生端砚、千问办公、WPS 灵犀）。
 - **输入框里的模型按钮**显示当前模型的品牌图标、模型名和推理深度。
 - **常用模型**放在顶部，一键切换。
 - **搜索**：右上角搜索框支持按名称、符号、序号过滤。
@@ -16,7 +16,8 @@
 
 - 注册到 `conversation.input.model` 槽位，优先级 `-1`，因此覆盖内置的模型选择器；本插件出错时，槽位会自动回退到内置选择器，不影响使用。
 - 数据完全来自内置的 `modelDirectories` 服务，切换模型和推理深度的调用路径与内置选择器一致。
-- 品牌图标内嵌在 `client.js` 的 `LOGOS` 表中（来源 [lobe-icons](https://github.com/lobehub/lobe-icons)，MIT 许可），不依赖外网。
+- 品牌图标内嵌在 `client.js` 的 `LOGOS` 表中，不依赖外网：模型品牌用 [lobe-icons](https://github.com/lobehub/lobe-icons)（MIT）的单色矢量；部分提供商（小浣熊、WorkBuddy、Trae、AutoClaw、Qoder、CodeArts、ZCode、豆包工作、书生端砚、千问办公、WPS 灵犀）用各自的 App 图标，以 48×48 PNG data URI 内联。
+- 提供商名称前优先识别 App：`PROVIDER_BRAND_RULES` 按提供商 id/名称匹配，优先级低于模型品牌识别——所以格子里显示模型自己的品牌，分组标题和图例显示 App 图标。
 
 ## 可调参数
 
