@@ -1,0 +1,30 @@
+{
+  "skill_name": "dsh-plugin-development",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Add a DSH Tool that returns several thousand CRM records and a result card. Model context is often truncated, but Code Mode still needs the complete data.",
+      "expected_output": "Separate canonical value, model rendering, top-level presentation metadata, and durable Code Mode projection; preserve the typed canonical result, bound model/UI projections, and consider a server aggregate or high-level business Tool before changing generic JSON spill.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "This DSH plugin works in the monorepo but fails in a server Profile with Cannot find package @deepseek-ai/dsh-tools. The service starts with node --import tsx/esm.",
+      "expected_output": "Diagnose installation closure and production entrypoint issues; inspect built exports, peer resolution from the plugin directory, bundle/profile configuration, and validate a built CLI in a clean Profile without hoisted source dependencies.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "A tool.details.toolview component passes SSR tests, but Open details shows an empty panel. Direct Tool calls work, while Code Mode cards stay pending.",
+      "expected_output": "Split the problem into real UI owner/selection/keyed-slot composition and nested Code Mode durable projection; require mounted browser-click and session-replay verification rather than only changing the React component or presentationMeta.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "An Agent must build a capacity plan from 800 accounts and 1,200 assets. Existing list Tools are paginated, so I plan to let the model fetch every page and summarize it.",
+      "expected_output": "Keep atomic paginated Tools but reject model-owned full scans; add authoritative server aggregation and a high-level business Tool owning pagination, joins, capacity, limits, and gaps, with preview separated from mutation.",
+      "files": []
+    }
+  ]
+}
+

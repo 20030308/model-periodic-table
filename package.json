@@ -1,24 +1,62 @@
 {
   "name": "model-periodic-table",
-  "version": "1.0.0",
-  "description": "Periodic-table style model picker for the DSH composer.",
-  "private": true,
+  "version": "0.7.0-periodic.1",
   "type": "module",
-  "license": "MIT",
+  "license": "GPL-3.0-only",
+  "description": "Modified Obsidian Prism 0.7.0 derivative: keeps Prism's palettes, ambient hero, mascots, starfield effort slider and session tools, but replaces only the model picker with an interactive periodic table.",
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.4.0-0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Neflibata02/dsh-Obsidian-Prism.git"
+  },
+  "homepage": "https://github.com/Neflibata02/dsh-Obsidian-Prism#readme",
+  "bugs": {
+    "url": "https://github.com/Neflibata02/dsh-Obsidian-Prism/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-theme",
+    "obsidian-prism",
+    "cordis"
+  ],
+  "icon": "./icon.svg",
+  "contributors": [
+    "Obsidian Prism derivative maintained as model-periodic-table (modified 2026-12-19)"
+  ],
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
-    "./icon": "./icon.svg",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
   },
   "files": [
     "index.js",
+    "session-manager.js",
     "client.js",
+    "src",
+    "build.mjs",
+    "LICENSE",
     "cordis.patch.yml",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES.md",
+    "locale/*.json",
     "docs",
     "icon.svg"
   ],
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
   "dsh": {
+    "manifestVersion": 1,
     "bundle": {
       "patch": "./cordis.patch.yml"
     },
@@ -26,8 +64,10 @@
       "platform": "web",
       "immediately": true,
       "inject": [
-        "@deepseek-ai/dsh-client-ui-conversation",
-        "@deepseek-ai/dsh-client-ui-model-selection"
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-general",
+        "@deepseek-ai/dsh-client-ui-workspace"
       ]
     }
   }

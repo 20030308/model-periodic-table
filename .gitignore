@@ -1,4 +1,4 @@
 node_modules/
-*.log
+dist/
+ref/
 .DS_Store
-Thumbs.db

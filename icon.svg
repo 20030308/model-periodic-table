@@ -1,7 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect x="6" y="6" width="52" height="52" rx="12" fill="#EAF2FF"/>
-  <rect x="14" y="14" width="36" height="36" rx="8" fill="#4C8DFF" fill-opacity=".14" stroke="#4C8DFF" stroke-width="2.4"/>
-  <text x="19" y="24" font-family="Segoe UI, Arial, sans-serif" font-size="7" font-weight="600" fill="#4C8DFF">79</text>
-  <text x="32" y="41" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#2F6FE0">Au</text>
-  <ellipse cx="32" cy="46" rx="10" ry="3" stroke="#2F6FE0" stroke-width="1.4" stroke-opacity=".7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <clipPath id="facet-clip">
+      <path d="M18 3 L33 18 L18 33 L3 18 Z" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#facet-clip)">
+    <rect x="3" y="3" width="15" height="15" fill="#09090B" />
+    <rect x="18" y="3" width="15" height="15" fill="#141413" />
+    <rect x="3" y="18" width="15" height="15" fill="#E8EEF6" />
+    <rect x="18" y="18" width="15" height="15" fill="#EBE6DC" />
+  </g>
+  <path d="M18 3 L33 18 L18 33 L3 18 Z" fill="none" stroke="#3186FF" stroke-width="1.5" />
 </svg>

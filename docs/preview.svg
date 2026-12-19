@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="252" viewBox="0 0 640 252" role="img" aria-label="Four palettes with accent and radius variants">
+  <rect width="640" height="252" fill="#0E0E11" />
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <g transform="translate(24 24)">
+      <rect width="136" height="96" rx="12" fill="#09090B" stroke="#2E2E36" stroke-width="1" />
+      <rect x="14" y="14" width="108" height="68" rx="8" fill="#0E0E11" />
+      <rect x="24" y="26" width="52" height="8" rx="4" fill="#ECECF2" />
+      <rect x="24" y="42" width="80" height="6" rx="3" fill="#A6A6B2" />
+      <rect x="24" y="56" width="64" height="6" rx="3" fill="#76767F" />
+      <rect x="96" y="24" width="22" height="22" rx="11" fill="#3186FF" />
+      <text x="0" y="118" fill="#ECECF2" font-size="13" font-weight="500">Obsidian · 黑曜</text>
+      <text x="0" y="136" fill="#8E8E9B" font-size="11">#09090B / #0E0E11</text>
+    </g>
+    <g transform="translate(176 24)">
+      <rect width="136" height="96" rx="12" fill="#10100F" stroke="#35352F" stroke-width="1" />
+      <rect x="14" y="14" width="108" height="68" rx="8" fill="#141413" />
+      <rect x="24" y="26" width="52" height="8" rx="4" fill="#F0EDE6" />
+      <rect x="24" y="42" width="80" height="6" rx="3" fill="#ADA79B" />
+      <rect x="24" y="56" width="64" height="6" rx="3" fill="#7C776D" />
+      <rect x="96" y="24" width="22" height="22" rx="11" fill="#D08A44" />
+      <text x="0" y="118" fill="#F0EDE6" font-size="13" font-weight="500">Charcoal · 暖炭</text>
+      <text x="0" y="136" fill="#969084" font-size="11">#10100F / #141413</text>
+    </g>
+    <g transform="translate(328 24)">
+      <rect width="136" height="96" rx="12" fill="#E8EEF6" stroke="#C9D4E2" stroke-width="1" />
+      <rect x="14" y="14" width="108" height="68" rx="8" fill="#F4F7FB" />
+      <rect x="24" y="26" width="52" height="8" rx="4" fill="#14181F" />
+      <rect x="24" y="42" width="80" height="6" rx="3" fill="#4A5462" />
+      <rect x="24" y="56" width="64" height="6" rx="3" fill="#6E7887" />
+      <rect x="96" y="24" width="22" height="22" rx="11" fill="#256CE0" />
+      <text x="0" y="118" fill="#F4F7FB" font-size="13" font-weight="500">Crystal · 晶石</text>
+      <text x="0" y="136" fill="#919FB2" font-size="11">#E8EEF6 / #F4F7FB</text>
+    </g>
+    <g transform="translate(480 24)">
+      <rect width="136" height="96" rx="12" fill="#EBE6DC" stroke="#CFC6B5" stroke-width="1" />
+      <rect x="14" y="14" width="108" height="68" rx="8" fill="#F6F4EE" />
+      <rect x="24" y="26" width="52" height="8" rx="4" fill="#1B1813" />
+      <rect x="24" y="42" width="80" height="6" rx="3" fill="#574F42" />
+      <rect x="24" y="56" width="64" height="6" rx="3" fill="#7B7263" />
+      <rect x="96" y="24" width="22" height="22" rx="11" fill="#A9631F" />
+      <text x="0" y="118" fill="#F6F4EE" font-size="13" font-weight="500">Alabaster · 雪石</text>
+      <text x="0" y="136" fill="#9E9485" font-size="11">#EBE6DC / #F6F4EE</text>
+    </g>
+    <line x1="24" y1="184" x2="616" y2="184" stroke="#22222A" stroke-width="1" />
+    <g transform="translate(24 204)">
+      <circle cx="8" cy="8" r="7" fill="#4C9BFF" />
+      <circle cx="30" cy="8" r="7" fill="#A78BFA" />
+      <circle cx="52" cy="8" r="7" fill="#E3A63F" />
+      <circle cx="74" cy="8" r="7" fill="#C4C4CE" />
+      <text x="94" y="12" fill="#9A9AA8" font-size="11">accent · cobalt / iris / amber / mono</text>
+      <rect x="330" y="1" width="24" height="14" rx="2" fill="none" stroke="#6E6E7C" stroke-width="1.2" />
+      <rect x="362" y="1" width="24" height="14" rx="5" fill="none" stroke="#6E6E7C" stroke-width="1.2" />
+      <rect x="394" y="1" width="24" height="14" rx="7" fill="none" stroke="#6E6E7C" stroke-width="1.2" />
+      <text x="428" y="12" fill="#9A9AA8" font-size="11">corners · crisp / soft / round</text>
+    </g>
+  </g>
+</svg>

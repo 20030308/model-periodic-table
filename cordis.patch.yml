@@ -1,4 +1,5 @@
-# dsh bundle patch: inserts this plugin into a profile's layer stack.
+# The model-periodic-table entry owns both Client slots and Host session routes.
+# It is a modified Obsidian Prism 0.7.0 derivative (see NOTICE).
 - insert:
     - id: model-periodic-table
       name: 'model-periodic-table'
