@@ -14079,6 +14079,9 @@ var DICT = {
     "search.empty": "没有匹配的模型。",
     "panel.usage": "用途",
     "panel.effort": "选择推理深度 (Effort)",
+    "panel.ratio": "倍率",
+    "ratio.title": "计费倍率 ×{value}",
+    "ratio.estimated": "参考倍率 ≈×{value}（同模型中转其他提供方或按公开价格折算，仅供参考）",
     "panel.current": "当前使用",
     "panel.use": "使用此模型",
     "panel.close": "关闭面板",
@@ -14143,6 +14146,9 @@ var DICT = {
     "search.empty": "No matching models.",
     "panel.usage": "Usage",
     "panel.effort": "Reasoning effort",
+    "panel.ratio": "Multiplier",
+    "ratio.title": "Billing multiplier ×{value}",
+    "ratio.estimated": "Reference multiplier ≈×{value} (from another relay provider or public pricing; approximate)",
     "panel.current": "Current",
     "panel.use": "Use this model",
     "panel.close": "Close panel",
@@ -14207,6 +14213,9 @@ var DICT = {
     "search.empty": "一致するモデルがありません。",
     "panel.usage": "用途",
     "panel.effort": "推論強度を選択 (Effort)",
+    "panel.ratio": "倍率",
+    "ratio.title": "課金倍率 ×{value}",
+    "ratio.estimated": "参考倍率 ≈×{value}（他の中転プロバイダーまたは公開価格から換算、参考値）",
     "panel.current": "使用中",
     "panel.use": "このモデルを使用",
     "panel.close": "パネルを閉じる",
@@ -14245,6 +14254,9 @@ var DICT = {
     "search.empty": "No hay modelos coincidentes.",
     "panel.usage": "Uso",
     "panel.effort": "Esfuerzo de razonamiento",
+    "panel.ratio": "Multiplicador",
+    "ratio.title": "Multiplicador de facturación ×{value}",
+    "ratio.estimated": "Multiplicador de referencia ≈×{value} (de otro proveedor de retransmisión o precios públicos; aproximado)",
     "panel.current": "Actual",
     "panel.use": "Usar este modelo",
     "panel.close": "Cerrar panel",
@@ -14283,6 +14295,9 @@ var DICT = {
     "search.empty": "Aucun modèle correspondant.",
     "panel.usage": "Usage",
     "panel.effort": "Effort de raisonnement",
+    "panel.ratio": "Multiplicateur",
+    "ratio.title": "Multiplicateur de facturation ×{value}",
+    "ratio.estimated": "Multiplicateur de référence ≈×{value} (d’un autre fournisseur de relais ou de prix publics ; indicatif)",
     "panel.current": "Actuel",
     "panel.use": "Utiliser ce modèle",
     "panel.close": "Fermer le panneau",
@@ -14321,6 +14336,9 @@ var DICT = {
     "search.empty": "Keine passenden Modelle.",
     "panel.usage": "Verwendung",
     "panel.effort": "Argumentationsaufwand",
+    "panel.ratio": "Multiplikator",
+    "ratio.title": "Abrechnungsmultiplikator ×{value}",
+    "ratio.estimated": "Referenzmultiplikator ≈×{value} (von einem anderen Relay-Anbieter oder öffentlichen Preisen; Näherung)",
     "panel.current": "Aktuell",
     "panel.use": "Dieses Modell verwenden",
     "panel.close": "Panel schließen",
@@ -14359,6 +14377,9 @@ var DICT = {
     "search.empty": "Нет подходящих моделей.",
     "panel.usage": "Назначение",
     "panel.effort": "Усилие рассуждения",
+    "panel.ratio": "Множитель",
+    "ratio.title": "Множитель тарификации ×{value}",
+    "ratio.estimated": "Ориентировочный множитель ≈×{value} (от другого провайдера ретрансляции или публичных цен; приблизительно)",
     "panel.current": "Текущая",
     "panel.use": "Использовать эту модель",
     "panel.close": "Закрыть панель",
@@ -14397,6 +14418,9 @@ var DICT = {
     "search.empty": "Nenhum modelo correspondente.",
     "panel.usage": "Uso",
     "panel.effort": "Esforço de raciocínio",
+    "panel.ratio": "Multiplicador",
+    "ratio.title": "Multiplicador de cobrança ×{value}",
+    "ratio.estimated": "Multiplicador de referência ≈×{value} (de outro provedor de retransmissão ou preços públicos; aproximado)",
     "panel.current": "Atual",
     "panel.use": "Usar este modelo",
     "panel.close": "Fechar painel",
@@ -14479,14 +14503,19 @@ var CSS2 = ` .mpt-root{position:relative;display:inline-flex;max-width:100%}
  .mpt-group-dot{width:6px;height:6px;border-radius:50%;background:hsl(var(--mpt-hue) var(--mpt-sym-s) var(--mpt-sym-l))}
  .mpt-group-name{color:hsl(var(--mpt-hue) var(--mpt-sym-s) var(--mpt-sym-l));font-weight:600}
  .mpt-group-count{font-weight:400;letter-spacing:0;text-transform:none}
- .mpt-cell{position:relative;min-width:0;height:48px;padding:3px 2px 2px;border:0;border-radius:7px;background:transparent;color:inherit;font:inherit;cursor:pointer;display:grid;grid-template-rows:12px 1fr;align-items:center;justify-items:center;text-align:center;transition:background .12s,box-shadow .12s}
+ .mpt-cell{position:relative;min-width:0;height:48px;padding:3px 2px 2px;border:0;border-radius:7px;background:transparent;color:inherit;font:inherit;cursor:pointer;display:grid;grid-template-rows:12px 1fr 9px;align-items:center;justify-items:center;text-align:center;transition:background .12s,box-shadow .12s}
  .mpt-cell:hover:not(:disabled){background:hsl(var(--mpt-hue) var(--mpt-sym-s) var(--mpt-sym-l) / var(--mpt-cell-hover-a))}
  .mpt-cell:active:not(:disabled){transform:translateY(0)}
  .mpt-cell:focus-visible{outline:none;box-shadow:0 0 0 2px var(--mpt-primary)}
  .mpt-cell:disabled{cursor:not-allowed;opacity:.55}
  .mpt-cell-name{font-size:9px;line-height:12px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--mpt-text-2);justify-self:stretch}
  .mpt-cell-sym{font-size:13px;line-height:1;font-weight:600;color:hsl(var(--mpt-hue) var(--mpt-sym-s) var(--mpt-sym-l));letter-spacing:-.02em}
- .mpt-cell[data-current="true"]{background:hsl(var(--mpt-hue) var(--mpt-sym-s) var(--mpt-sym-l) / var(--mpt-cell-hover-a));box-shadow:inset 0 -2px 0 var(--mpt-primary)}
+ /* 倍率像原子量一样落在元素格底部，缺数据时该行留空以保持整表对齐 */
+  .mpt-cell-ratio{max-width:100%;overflow:hidden;white-space:nowrap;font-size:8px;line-height:9px;font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:0;color:var(--mpt-text-3);opacity:.85;pointer-events:none}
+  .mpt-cell:hover .mpt-cell-ratio{opacity:1}
+  .mpt-cell[data-current="true"] .mpt-cell-ratio{color:var(--mpt-primary);opacity:1}
+  .mpt-cell-ratio[data-estimated="true"]{opacity:.72;font-style:italic}
+  .mpt-cell[data-current="true"]{background:hsl(var(--mpt-hue) var(--mpt-sym-s) var(--mpt-sym-l) / var(--mpt-cell-hover-a));box-shadow:inset 0 -2px 0 var(--mpt-primary)}
  .mpt-cell[data-current="true"] .mpt-cell-sym,.mpt-cell[data-current="true"] .mpt-cell-name{color:var(--mpt-primary);font-weight:600}
  .mpt-cell[data-picked="true"]{box-shadow:0 0 0 2px var(--mpt-primary)}
  .mpt-cell[data-dim="true"]{opacity:.22}
@@ -14503,7 +14532,10 @@ var CSS2 = ` .mpt-root{position:relative;display:inline-flex;max-width:100%}
  .mpt-panel-main{min-width:0;flex:1;display:flex;flex-direction:column}
  .mpt-panel-title{font-size:11px;line-height:15px;font-weight:600;color:var(--mpt-text-1);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  .mpt-panel-status{font-size:9px;line-height:12px;color:var(--mpt-text-3)}
- .mpt-panel-close{margin-left:auto;flex:none;width:18px;height:18px;border:0;border-radius:4px;background:transparent;color:var(--mpt-text-3);cursor:pointer;font-size:12px;line-height:18px;padding:0}
+  .mpt-panel-ratio{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin:1px 0 2px;padding:3px 5px;border-radius:5px;background:var(--mpt-bg-soft);font-size:9.5px;line-height:13px;color:var(--mpt-text-3)}
+  .mpt-panel-ratio-value{font-size:11px;line-height:14px;font-weight:650;color:var(--mpt-text-1);font-variant-numeric:tabular-nums}
+  .mpt-panel-ratio-value[data-estimated="true"]{font-style:italic;color:var(--mpt-text-2)}
+  .mpt-panel-close{margin-left:auto;flex:none;width:18px;height:18px;border:0;border-radius:4px;background:transparent;color:var(--mpt-text-3);cursor:pointer;font-size:12px;line-height:18px;padding:0}
  .mpt-panel-close:hover{background:var(--mpt-hover);color:var(--mpt-text-1)}
  .mpt-effort{display:flex;align-items:center;gap:6px;width:100%;padding:4px 6px;border-radius:6px;border:1px solid transparent;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer}
  .mpt-effort:hover:not(:disabled){background:var(--mpt-hover)}
@@ -14746,6 +14778,19 @@ function idOf(value) {
 function routeKey(provider, model) {
   return String(idOf(provider)) + "/" + String(idOf(model));
 }
+function formatRatio(value) {
+  if (value === null || value === void 0 || value === "") return "";
+  const text = String(value);
+  return text.charAt(0) === "~" ? "≈×" + text.slice(1) : "×" + text;
+}
+function isEstimatedRatio(value) {
+  return typeof value === "string" && value.charAt(0) === "~";
+}
+function ratioHint(t, value) {
+  if (!value) return "";
+  const label = isEstimatedRatio(value) ? "ratio.estimated" : "ratio.title";
+  return t(label, { value: isEstimatedRatio(value) ? String(value).slice(1) : value });
+}
 function interpolate(text, params) {
   if (!params) return text;
   return String(text).replace(/\{(\w+)\}/g, (match, name) => Object.prototype.hasOwnProperty.call(params, name) ? String(params[name]) : match);
@@ -14930,6 +14975,8 @@ function createPeriodicModelTable(React3, ReactDOM2) {
     const [position, setPosition] = useState2(null);
     const [query, setQuery] = useState2("");
     const [pickedKey, setPickedKey] = useState2(void 0);
+    const [ratioMap, setRatioMap] = useState2(null);
+    const ratioRequest = useRef2(false);
     const [actionError, setActionError] = useState2(null);
     const [optionError, setOptionError] = useState2(null);
     const [activePane, setActivePane] = useState2(null);
@@ -14937,6 +14984,30 @@ function createPeriodicModelTable(React3, ReactDOM2) {
     useEffect2(() => {
       if (typeof load === "function") load();
     }, [load]);
+    useEffect2(() => {
+      if (!open || ratioMap !== null || ratioRequest.current) return void 0;
+      ratioRequest.current = true;
+      let cancelled = false;
+      fetch("api/model-ratios", { headers: { accept: "application/json" } }).then((response) => response.ok ? response.json() : null).then((body) => {
+        if (cancelled || !body || body.ok === false) return;
+        const map = {};
+        const providers = body.providers && typeof body.providers === "object" ? body.providers : {};
+        Object.keys(providers).forEach((providerId) => {
+          const ratios = providers[providerId] && providers[providerId].ratios;
+          if (!ratios || typeof ratios !== "object") return;
+          Object.keys(ratios).forEach((modelId) => {
+            if (ratios[modelId]) map[String(providerId) + "/" + String(modelId)] = String(ratios[modelId]);
+          });
+        });
+        setRatioMap(map);
+      }).catch(() => {
+      }).finally(() => {
+        ratioRequest.current = false;
+      });
+      return () => {
+        cancelled = true;
+      };
+    }, [open, ratioMap]);
     const groups = Array.isArray(state && state.groups) ? state.groups : [];
     const current = state && state.current || null;
     const currentKey = current ? routeKey(current.provider, current.model) : null;
@@ -14962,12 +15033,13 @@ function createPeriodicModelTable(React3, ReactDOM2) {
             brand,
             name: String(model.name || model.id),
             description: typeof model.description === "string" ? model.description : "",
+            ratio: ratioMap ? ratioMap[routeKey(group.id, model.id)] || null : null,
             searchText: (String(model.name || "") + " " + String(model.id || "") + " " + String(group.name || "") + " " + symbol + " " + number).toLowerCase()
           });
         });
       });
       return list;
-    }, [groups]);
+    }, [groups, ratioMap]);
     const groupViews = useMemo2(() => {
       const byGroup = /* @__PURE__ */ new Map();
       elements.forEach((element) => {
@@ -15257,6 +15329,8 @@ function createPeriodicModelTable(React3, ReactDOM2) {
           const isCurrent = element.key === currentKey;
           const isPicked = element.key === effectivePickedKey;
           const dim = Boolean(normalizedQuery && !matches(element));
+          const ratioText = element.ratio ? formatRatio(element.ratio) : "";
+          const ratioHintText = element.ratio ? ratioHint(t, element.ratio) : "";
           gridChildren.push(h2(
             "button",
             {
@@ -15269,12 +15343,17 @@ function createPeriodicModelTable(React3, ReactDOM2) {
               "data-picked": isPicked ? "true" : "false",
               "data-dim": dim ? "true" : "false",
               "aria-pressed": isCurrent ? "true" : "false",
-              "aria-label": element.name + " · " + element.group.name + " #" + element.number + (isCurrent ? ", " + t("panel.current") : ""),
-              title: element.name + " · " + element.group.name + " · #" + element.number,
+              "aria-label": element.name + " · " + element.group.name + " #" + element.number + (ratioHintText ? " · " + ratioHintText : "") + (isCurrent ? ", " + t("panel.current") : ""),
+              title: element.name + " · " + element.group.name + " · #" + element.number + (ratioHintText ? " · " + ratioHintText : ""),
               onClick: () => isPicked ? applyElement(element, activeEffort) : setPickedKey(element.key)
             },
             h2("span", { className: "mpt-cell-name" }, element.name),
-            element.brand ? h2(BrandLogo, { className: "mpt-cell-logo", brand: element.brand }) : h2("span", { className: "mpt-cell-sym" }, element.symbol)
+            element.brand ? h2(BrandLogo, { className: "mpt-cell-logo", brand: element.brand }) : h2("span", { className: "mpt-cell-sym" }, element.symbol),
+            h2("span", {
+              className: "mpt-cell-ratio",
+              "data-ratio": element.ratio ? "true" : "false",
+              "data-estimated": isEstimatedRatio(element.ratio) ? "true" : "false"
+            }, ratioText)
           ));
         });
       });
@@ -15294,6 +15373,21 @@ function createPeriodicModelTable(React3, ReactDOM2) {
             h2("button", { key: "close", type: "button", className: "mpt-panel-close", "aria-label": t("panel.close"), onClick: () => setPickedKey(null) }, "×")
           )
         ];
+        if (picked.ratio) {
+          panelChildren.push(h2(
+            "div",
+            {
+              key: "ratio",
+              className: "mpt-panel-ratio",
+              title: ratioHint(t, picked.ratio)
+            },
+            h2("span", { className: "mpt-panel-ratio-label" }, t("panel.ratio")),
+            h2("span", {
+              className: "mpt-panel-ratio-value",
+              "data-estimated": isEstimatedRatio(picked.ratio) ? "true" : "false"
+            }, formatRatio(picked.ratio))
+          ));
+        }
         if (efforts.length > 0) {
           panelChildren.push(h2(props.EffortSlider, {
             key: "effort:" + picked.key + ":" + efforts.map((effort) => effort.id).join("|"),

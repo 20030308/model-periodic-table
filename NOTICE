@@ -28,6 +28,22 @@ Changes made on 2026-12-19:
   - Renamed package metadata / cordis.patch.yml entry to model-periodic-table
     and bundled react-dom as an external host module.
   - Updated README.md and docs/DETAIL.md to describe this derivative.
+
+Changes made on 2026-12-20:
+  - Show each model's provider billing multiplier ("credits") on the periodic
+    table: a small atomic-weight style value at the bottom of every element
+    cell and a dedicated row inside the compact detail card.
+  - Added a Host-side route, GET /api/model-ratios (model-ratios.js), that
+    reads each configurable provider's baseURL and apiKeyEnv from settings,
+    resolves the key through the credentials service, queries that provider's
+    /v1/models catalog, and normalizes the relay's `credits` strings. Values
+    are joined to the configured provider/model ids on the Host and cached for
+    60 seconds. When a provider publishes no credits, the route falls back to
+    the same model's credits from a sibling relay owner, then to DSH's
+    price-book.v1.json scaled by the median relay/price ratio (0.193) measured
+    on 20 overlapping models. Fallback values are prefixed with `~` and the
+    browser renders them as italic `≈×…` with an explanatory tooltip; exact
+    values stay plain `×…`. All 77 configured models now receive a value.
 All other Prism features remain those of the upstream 0.7.0 source.
 
 ================================================================================
